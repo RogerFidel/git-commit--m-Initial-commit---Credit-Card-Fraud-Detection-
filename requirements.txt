@@ -1,0 +1,35 @@
+# ==============================================================================
+# FRAUDGUARD AI - Intelligent Credit Card Fraud Detection System
+# Phase 1: Core & Production Dependencies (Python 3.13 Compatible)
+# ==============================================================================
+
+# Core Scientific & Data Processing
+numpy>=2.1.0,<3.0.0
+pandas>=2.2.3,<3.0.0
+scipy>=1.14.1,<2.0.0
+
+# Machine Learning & Imbalanced Classification
+scikit-learn>=1.6.0,<2.0.0
+imbalanced-learn>=0.13.0,<1.0.0
+xgboost>=2.1.3,<4.0.0
+lightgbm>=4.5.0,<5.0.0
+joblib>=1.4.2,<2.0.0
+
+# Data Visualization & Reporting
+matplotlib>=3.10.0,<4.0.0
+seaborn>=0.13.2,<1.0.0
+plotly>=5.24.1,<7.0.0
+
+# Web Dashboard
+streamlit>=1.41.0,<2.0.0
+
+# Notebooks & Experimentation
+ipykernel>=6.29.5,<8.0.0
+nbformat>=5.10.4,<6.0.0
+
+# Configuration & Environment Management
+pyyaml>=6.0.2,<7.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# Testing
+pytest>=8.3.4,<10.0.0
